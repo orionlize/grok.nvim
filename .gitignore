@@ -1,0 +1,13 @@
+# Lua
+*.log
+
+# OS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+
+# Temporary test files
+test_*.lua
+*.tmp
